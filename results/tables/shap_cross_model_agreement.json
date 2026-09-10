@@ -1,0 +1,19 @@
+{
+  "top_k": 8,
+  "tree_only": [
+    "slope"
+  ],
+  "linear_only": [
+    "chol"
+  ],
+  "agreed": [
+    "ca",
+    "cp_0.0",
+    "exang",
+    "oldpeak",
+    "thal_2.0",
+    "thal_3.0",
+    "thalach"
+  ],
+  "jaccard_similarity": 0.778
+}

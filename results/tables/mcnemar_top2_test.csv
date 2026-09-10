@@ -1,0 +1,2 @@
+model_1,model_2,only_model_1_correct,only_model_2_correct,statistic,p_value
+svm_rbf,logistic_regression,2,1,1.0,1.0
